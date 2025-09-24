@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metric/Imperial Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="metricImperial.jpg">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Metric/Imperial Unit Converter</h2>
+
+            <input type="number" id="input-value" placeholder="Enter No.">
+            <button id="convert-btn">Convert</button>
+
+            <div class="results"> 
+                <div class="result-section">
+                    <h3>length(meter/feet)</h3>
+                    <p id="length-result"></p>
+                </div>
+
+                <div class="result-section">
+                    <h3>volume(liters/Galloons)</h3>
+                    <p id="volume-result"></p>
+                </div>
+
+                <div class="result-section">
+                    <h3>Mass(Kilograms/Pounds)</h3>
+                    <p id="mass-result"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
